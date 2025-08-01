@@ -1,0 +1,2 @@
+# -Optimizing-Social-Media-Strategy-for-Maximum-Avergage-Engagement-Across-Platforms-and-Regions-
+This project investigates how **content creators** and brand marketers can refine their **social media strategies** to increase engagement and reach. By analyzing performance across various **platforms and geographical regions**, we aim to provide actionable insights for targeting audiences more effectively.
